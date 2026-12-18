@@ -1,7 +1,5 @@
 # BuildWise---Smart-Construction-Cost-Estimation-System
 
-# BuildWise — Smart Construction Cost Estimation System
-
 BuildWise is a full-stack web-based construction cost estimation and project management platform designed to help construction companies, engineers, and administrators efficiently manage projects, clients, materials, labor rates, BOQs, cost estimations, and project progress.
 
 The system provides role-based access for **Administrators and Engineers**, allowing each user to perform their respective tasks through a centralized and user-friendly platform.
